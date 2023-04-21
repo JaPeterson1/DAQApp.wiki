@@ -29,3 +29,6 @@ WIND_TURBINE_2_AIR_DENSITY = 1.2 #kg/m^3
 This is the time, in seconds, between each update to the server. For example, if this number is 3600, the program will wait 1 hour between sending a data snapshot to the server.
 ### Average Resolution
 The sensor data is sampled more frequently than the data is sent to the server and averaged to smooth out inconsistencies in data from clouds, gusts, or other unpredictable factors. The sensors will update every ```serverUpdateFrequency*averageResolution``` seconds. If ```serverUpdateFrequency``` is 3600 and ```averageResolution``` is 1/60, then the sensors will be sampled once per minute, and the average of 60 samples will be sent to the server each hour.
+
+### SQL_HOST_IP
+The IP address of the server laptop on the local network is needed for the pi to connect to the server. The server should be set up in the router settings to have a static IP of 192.168.50.2. If this is not the case, you can check the server's 
