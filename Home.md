@@ -2,4 +2,6 @@
 
 [Editing the Configuration](Configuration)
 
-[Server setup]()
+[SQL Server details](SQL Server)
+
+[Arduino details](Arduino)
