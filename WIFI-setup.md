@@ -1,0 +1,1 @@
+Static IP addresses must be assigned for both the server and the PI. The server should have the address of 192.168.50.2, and the pi should have the address of 192.168.50.3. 
