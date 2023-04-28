@@ -1,3 +1,5 @@
+# Overview of Constants file
+
 All program variables can be edited in [constants.py](https://github.com/JaPeterson1/DAQApp/blob/master/constants.py). 
 
 To edit the configuration, connect to the Pi over ssh (see [connecting to the Pi](connecting)). Then run enter into the terminal ```cd DAQApp`` and ```nano constants.py```. This will open a text editor that allows you to change the constants. 
