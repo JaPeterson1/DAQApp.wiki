@@ -1,4 +1,4 @@
-# Overview of Constants file
+## Overview of Constants file
 
 All program variables can be edited in [constants.py](https://github.com/JaPeterson1/DAQApp/blob/master/constants.py). 
 
