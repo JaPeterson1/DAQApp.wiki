@@ -1,6 +1,6 @@
 All program variables can be edited in [constants.py](https://github.com/JaPeterson1/DAQApp/blob/master/constants.py). 
 
-To edit the configuration, connect to the Pi over ssh (see [connecting to the Pi](connectingToThePi)). Then run enter into the terminal ```cd DAQApp`` and ```nano constants.py```. This will open a text editor that allows you to change the constants. 
+To edit the configuration, connect to the Pi over ssh (see [connecting to the Pi](connecting to the pi)). Then run enter into the terminal ```cd DAQApp`` and ```nano constants.py```. This will open a text editor that allows you to change the constants. 
 The variables that can be adjusted are the server update frequency, the server connection credentials, the ports of all the devices, and the constants for the wind turbines.
 
 ```python
