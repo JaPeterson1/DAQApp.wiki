@@ -33,4 +33,20 @@ This is the time, in seconds, between each update to the server. For example, if
 The sensor data is sampled more frequently than the data is sent to the server and averaged to smooth out inconsistencies in data from clouds, gusts, or other unpredictable factors. The sensors will update every ```serverUpdateFrequency*averageResolution``` seconds. If ```serverUpdateFrequency``` is 3600 and ```averageResolution``` is 1/60, then the sensors will be sampled once per minute, and the average of 60 samples will be sent to the server each hour.
 
 ### SQL_HOST_IP
-The IP address of the server laptop on the local network is needed for the pi to connect to the server. The server should be set up in the router settings to have a static IP of 192.168.50.2. If this is not the case, you can check the server's 
+The IP address of the server laptop on the local network is needed for the pi to connect to the server. The server should be set up in the router settings to have a static IP of 192.168.50.2. If this is not the case, you can check the server's ip by running ```ipconfig``` in the command prompt. 
+
+### SQL_USER_NAME and SQL_PASSWORD
+The username you want to connect to the server with. These can be configured in the MySQL workbench software on the server. 
+
+### ARDUINO_PORT
+The Arduino is the only device connected that uses the ACM protocol, so it will always be /dev/ttyACM0. 
+
+### SOLAR_CHARGER_1_PORT
+The port number of the first solar charger plugged in. If using the USB hub this will be the one closer to the wire. 
+
+### SOLAR_CHARGER_2_PORT
+The port number of the second solar charger plugged in. 
+To determine these /dev/tty???? addresses you can run ```ls /dev/ > dev1.txt```, unplug (or plug back in if it was unplugged to start) the device, ```ls /dev/ > dev2.txt```, and then ```diff dev1.txt dev2.txt```. 
+
+### WIND_TURBINE_X_?
+Set the constants for the wind turbine estimation equation. 
