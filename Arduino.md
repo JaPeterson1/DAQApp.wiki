@@ -8,5 +8,7 @@ Details on the wiring of the Arduino are in the electronics documentation. Code 
 
 Here is documentation on how the sensor code works:
 https://randomnerdtutorials.com/arduino-bh1750-ambient-light-sensor/
+
 https://wiki.dfrobot.com/Gravity_Analog_AC_Current_Sensor__SKU_SEN0211_
+
 https://www.instructables.com/How-to-Use-a-Adafruit-Anemometer-Sensor-With-Ardui/
