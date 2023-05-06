@@ -49,4 +49,4 @@ The port number of the second solar charger plugged in.
 To determine these /dev/tty???? addresses you can run ```ls /dev/ > dev1.txt```, unplug (or plug back in if it was unplugged to start) the device, ```ls /dev/ > dev2.txt```, and then ```diff dev1.txt dev2.txt```. 
 
 ### WIND_TURBINE_X_?
-Set the constants for the wind turbine estimation equation. 
+Set the constants for the wind turbine estimation equation. Details on the equation are [here](https://www.engineeringtoolbox.com/air-density-specific-weight-d_600.html)
