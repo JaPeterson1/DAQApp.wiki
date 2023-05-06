@@ -42,11 +42,12 @@ The username you want to connect to the server with. These can be configured in 
 The Arduino is the only device connected that uses the ACM protocol, so it will always be /dev/ttyACM0. 
 
 ### SOLAR_CHARGER_1_PORT
-The port number of the first solar charger plugged in. If using the USB hub this will be the one closer to the wire. 
+The port number of the first solar charger plugged in. If using the USB hub this will be the one closer to the wire.  
 
 ### SOLAR_CHARGER_2_PORT
 The port number of the second solar charger plugged in. 
 To determine these /dev/tty???? addresses you can run ```ls /dev/ > dev1.txt```, unplug (or plug back in if it was unplugged to start) the device, ```ls /dev/ > dev2.txt```, and then ```diff dev1.txt dev2.txt```. 
+If any of the solar charge controllers need to be removed, their line in ```main.py``` creating them can be changed from ```solarCharger2 = solarchargerSim(constants.SOLAR_CHARGER_2_PORT)``` to ```solarCharger2 = solarcharger(constants.SOLAR_CHARGER_2_PORT)```. This can be done by editing the file on the pi in the same way you would [edit the configuration](configuration). 
 
 ### WIND_TURBINE_X_?
 Set the constants for the wind turbine estimation equation. Details on the equation are [here](https://www.engineeringtoolbox.com/air-density-specific-weight-d_600.html)
