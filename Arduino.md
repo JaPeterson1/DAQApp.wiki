@@ -7,6 +7,7 @@ The Arduino is connected over USB to the Pi. The Arduino code should respond to 
 Details on the wiring of the Arduino are in the electronics documentation. Code is the TICode.ino file. 
 
 Here is documentation on how the sensor code works:
+
 https://randomnerdtutorials.com/arduino-bh1750-ambient-light-sensor/
 
 https://wiki.dfrobot.com/Gravity_Analog_AC_Current_Sensor__SKU_SEN0211_
