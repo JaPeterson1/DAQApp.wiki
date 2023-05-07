@@ -50,4 +50,4 @@ To determine these /dev/tty???? addresses you can run ```ls /dev/ > dev1.txt```,
 If any of the solar charge controllers need to be removed, their line in ```main.py``` creating them can be changed from ```solarCharger2 = solarchargerSim(constants.SOLAR_CHARGER_2_PORT)``` to ```solarCharger2 = solarcharger(constants.SOLAR_CHARGER_2_PORT)```. This can be done by editing the file on the pi in the same way you would [edit the configuration](configuration). 
 
 ### WIND_TURBINE_X_?
-Set the constants for the wind turbine estimation equation. Details on the equation are [here](https://www.engineeringtoolbox.com/air-density-specific-weight-d_600.html)
+Set the constants for the wind turbine estimation equation. Details on the equation are [here](https://www.engineeringtoolbox.com/air-density-specific-weight-d_600.html) The WIND_TURBINE_#_EFFICIENCY variables must be experimentally determined. 
